@@ -1,1 +1,1 @@
-Response Format JSON: 
+This wiki contains some technical details for the DBM for Db2 plug-in for Zowe CLI.
