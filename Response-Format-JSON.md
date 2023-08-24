@@ -68,4 +68,4 @@ For more information about processing JSON response in python, see [Python sampl
 
 
 
-[Python samples]: samples/python/
+[Python samples]: https://github.com/BroadcomMFD/dbm-db2-for-zowe-cli/tree/main/samples/python
