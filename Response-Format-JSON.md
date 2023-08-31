@@ -1,4 +1,11 @@
-Use the `--rfj` parameter to enable JSON output during command execution.
+# Intro
+
+Besides the usual terminal output, DBM-Db2 Plug-in commands can return data in the JSON format using the `--rfj` parameter. This feature allows processing data in automation without redundant parsing. The following article describes the structure of such response, and provides examples of how it can be used in programming languages like Python.
+
+For more information about the Python usage, see [Python samples](https://github.com/BroadcomMFD/dbm-db2-for-zowe-cli/tree/main/samples/python).
+
+
+# Structure of the response
 
 The following example shows the typical output of the command execution with JSON output enabled:
 ```json
